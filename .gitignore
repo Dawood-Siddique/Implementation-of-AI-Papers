@@ -1,3 +1,6 @@
 .venv
 data/*
 !data/.gitkeep
+
+# per-paper datasets
+papers/*/data/
